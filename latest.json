@@ -1,0 +1,11 @@
+{
+  "version": "0.24.1",
+  "notes": "ASAS Desktop 0.24.1",
+  "pub_date": "2026-11-27T05:23:38Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocE92NlNEODBqSUdzS1pKSkNxZHZ5SEtGS2dtVWFvMjU2UlkybnlUQU16YzkxRHNhT1dPNm50M2dDV2k0Mk45YitOS21qRFN2M3Z5am9sQmE2bjBwaVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzU2MzE0CWZpbGU6QVNBU18wLjI0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjQuMQoydGZHeGdDTzhhU3JXcTk1RXBDZWJSK1RFdDRXbEgxSjdUK0dRTmdDM1NzSmJIYjlIQk9vQlFOMkFuTSsyR0JBMXNUdWVwVTgyTnVDWEYveFJvbXFBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.24.1/ASAS_0.24.1_x64-setup.exe"
+    }
+  }
+}
