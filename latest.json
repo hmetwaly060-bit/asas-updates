@@ -1,11 +1,11 @@
 {
-  "version": "0.30.4",
-  "notes": "ASAS 0.30.4 — إصلاح إثبات أمثلية التقطيع (F2) + كل تحديثات الويب حتى v0.30.4",
-  "pub_date": "2026-11-28T01:31:14Z",
+  "version": "0.31.0",
+  "notes": "أساس 0.31.0: اعتماد الأسعار بالجملة (للمكتبة وللمشروع)، «اللي مستخدم بس» وتغطية 80%، اعتماد الدفعة بعد المراجعة (A/B/C/X)، قاعدة تلقائية للعروض الموثقة (≤5%، 90 يوم)، تنبيه لما اعتماد سعر مستخدم يتسحب، محذوفات للبنود والمشاريع، تصحيح نص الـ PDF، والفئة النهائية شاملة الضريبة اختياري.",
+  "pub_date": "2026-11-28T10:18:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEViWm10cng1MmJJN09BWlV4a2VWeTNPeElubjFrNmF4clAxM3lsK1JPZjhzNzJaOUx5T1N1SkZ6MXFMY1h4cE9WUE9WSGhYSTJOcXBramV4cDA0VXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODI4Nzc0CWZpbGU6QVNBU18wLjMwLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzAuNAo4Y0l3ZkdCM1VyMUswRXVIRW1tUC9sNnpXWTJGbUFPTTlIbVRtS1p6bFMvQ2xkOGpEa2JaQ0RtVlk1eU5TdjUzWG1LZEM3RWRMdDZ0eG44UVl5eGpDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.30.4/ASAS_0.30.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEdhMWZpL1I5S1VHR3N2cGNQQmZmbldrMmhYemRWTWRpWkNTc0c0RmxsSjNWOWVjTzRHdmM0cTduWVNsd29RdUFwOENFY0duajhuL3VSUHd2alhITGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYwNDYwCWZpbGU6QVNBU18wLjMxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzEuMAplOXlCb01CWHV0QXk0QU5zd01ZZ3BwNE1xMlIzLzVpaUxHYUxjb0pzaDliKzBjSmpoV0FwQ2hCUWttK29qQ1VZTGxwMG1YUzdtWStOcVRzY0c1aWNBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.31.0/ASAS_0.31.0_x64-setup.exe"
     }
   }
 }
