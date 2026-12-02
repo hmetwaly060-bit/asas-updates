@@ -1,11 +1,11 @@
 {
-  "version": "0.32.1",
-  "notes": "أساس 0.32.1: شكل اللوجو الجديد وألوانه في شاشة البداية، وخانات المهام المستقلة. مفيش تغيير في الحسابات.",
-  "pub_date": "2026-12-02T08:58:17Z",
+  "version": "0.32.2",
+  "notes": "أساس ويب v0.32.2: اسم «مشروعاتي» بدل «المشاريع الحالية»، و«امسح مشروع» بينقله للمحذوفات (يرجع تاني) بضغطتين تأكيد.",
+  "pub_date": "2026-12-02T10:24:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEY4ZGZuaEs5SUx3K3J3aGJQeTQ0UVFQdVZsVzZHcEVKcDUyUTJQUENLRVh1RmU0WFpvbk15SENWSmpmUE94bVl5OHFOaEZubnAxb3p5TWVYU28xQ0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjE3CWZpbGU6QVNBU18wLjMyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMQpEZWlsdFJmb3dFN1NTbzFDWHAwYUVERktXamdDM0hJa0lENnloMFRPK3R5OFpIV3Nnenk3WHJlWEVDQkxHbE9aaTBRcHlNR1RzT083ZTZ1SkxjdnhDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.1/ASAS_0.32.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocE1zcVlQN3lRS2xIYkNhNHdLRkI0VEZmWHo1eGdhNVNUbVhCdklhNVQ0VVhhSUt6MmVBblVBb1RMcmUyYmhEbHdNV0plYzlKNkNLVENIa1Q5UEVHdVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2NDIwCWZpbGU6QVNBU18wLjMyLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMgpYT0xteCtzN2IwSWtRWEI5aUFOWlBkYWVqWHc1dzBCRXZ1ZDV1SStId0VTWkJtbXkzaXNxRzM0dGlnWm5yRm1KenB0eG96aklMNUkwNUxmc1JidGFCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.2/ASAS_0.32.2_x64-setup.exe"
     }
   }
 }
