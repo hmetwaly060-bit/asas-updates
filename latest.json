@@ -1,11 +1,11 @@
 {
-  "version": "0.31.0",
-  "notes": "أساس 0.31.0: اعتماد الأسعار بالجملة (للمكتبة وللمشروع)، «اللي مستخدم بس» وتغطية 80%، اعتماد الدفعة بعد المراجعة (A/B/C/X)، قاعدة تلقائية للعروض الموثقة (≤5%، 90 يوم)، تنبيه لما اعتماد سعر مستخدم يتسحب، محذوفات للبنود والمشاريع، تصحيح نص الـ PDF، والفئة النهائية شاملة الضريبة اختياري.",
-  "pub_date": "2026-11-28T10:18:34Z",
+  "version": "0.31.9",
+  "notes": "أساس 0.31.9: واجهة جديدة (دراسة مشروع / مكتب فني)، المهام المستقلة، حصر شبكة صرف بالانحدار، مرفقات المهام، مقارنة العروض. أسعار المالك مش جوه البرنامج.",
+  "pub_date": "2026-12-02T04:25:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEdhMWZpL1I5S1VHR3N2cGNQQmZmbldrMmhYemRWTWRpWkNTc0c0RmxsSjNWOWVjTzRHdmM0cTduWVNsd29RdUFwOENFY0duajhuL3VSUHd2alhITGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYwNDYwCWZpbGU6QVNBU18wLjMxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzEuMAplOXlCb01CWHV0QXk0QU5zd01ZZ3BwNE1xMlIzLzVpaUxHYUxjb0pzaDliKzBjSmpoV0FwQ2hCUWttK29qQ1VZTGxwMG1YUzdtWStOcVRzY0c1aWNBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.31.0/ASAS_0.31.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEJURzN2YUxJWjlFZkNjbGpiY2hjWllJcmdWYURDbmNlRkFBbDNmNmJDRkVGS0VqNmY4SzBQM2RrTlFNbUc2WE9Ham4vd3dHWllMWGhCMkVrMkRGRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg0ODcwCWZpbGU6QVNBU18wLjMxLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzEuOQpCcVRuRzhObzFUb2ZsMVhtdUZ4NWJjclV1QlNxSmpTcEN1aW1JVHFXTFNhbHZRMW5tRFdsYklFclg4cXl0VGw4dVkxMlB4aDg0VnJZN256QU5Fd0VEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.31.9/ASAS_0.31.9_x64-setup.exe"
     }
   }
 }
