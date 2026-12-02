@@ -1,11 +1,11 @@
 {
-  "version": "0.32.0",
-  "notes": "v0.32.0 — شيت الحصر من اللوحات (T0): الغرفة، رقم اللوحة، مرجع العنصر، الإجمالي/الخصم/الصافي، تفصيل الخصم لمكوّنات، 4 حالات مراجعة، إلغاء الاعتماد تلقائيًا عند التعديل، من غير هالك. + مقارنة العروض، وإرفاق اللوحات، وحصر شبكات الصرف (من v0.31.7–0.31.9).",
-  "pub_date": "2026-12-02T04:46:14Z",
+  "version": "0.32.1",
+  "notes": "أساس 0.32.1: شكل اللوجو الجديد وألوانه في شاشة البداية، وخانات المهام المستقلة. مفيش تغيير في الحسابات.",
+  "pub_date": "2026-12-02T08:58:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEZ0aXlUN0RiVmNSRTA2TklRbEV0cDUweTRCSFAzL3Y3eFhBTnptcGVPV2EwRFJPMlBNU2E0T2R4ZXpkbHZhMzh5TWpoMmt4TUVsd2R5aURpU2xKeXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2MDQ1CWZpbGU6QVNBU18wLjMyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMAoxMGR2K1B6YXZSMTJKL3h2ODVDWkRJTTRqOEk2SlVsTVRFYXpyS2kvQzE5aS9zV1I5YjMxYW9VSXpCZkhiR1JEVzJOcFMrc280RFZSSEVBd1JSVnlEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.0/ASAS_0.32.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEY4ZGZuaEs5SUx3K3J3aGJQeTQ0UVFQdVZsVzZHcEVKcDUyUTJQUENLRVh1RmU0WFpvbk15SENWSmpmUE94bVl5OHFOaEZubnAxb3p5TWVYU28xQ0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjE3CWZpbGU6QVNBU18wLjMyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMQpEZWlsdFJmb3dFN1NTbzFDWHAwYUVERktXamdDM0hJa0lENnloMFRPK3R5OFpIV3Nnenk3WHJlWEVDQkxHbE9aaTBRcHlNR1RzT083ZTZ1SkxjdnhDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.1/ASAS_0.32.1_x64-setup.exe"
     }
   }
 }
