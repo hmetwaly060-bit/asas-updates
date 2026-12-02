@@ -1,11 +1,11 @@
 {
-  "version": "0.32.3",
-  "notes": "ASAS Desktop 0.32.3 — شاشة البداية بشكل الموقع: البلد واللغة، والخلفية حسب البلد، ومشروعاتي",
-  "pub_date": "2026-12-02T11:54:59Z",
+  "version": "0.33.0",
+  "notes": "أساس 0.33.0: قياس الأطوال والمساحات والأعداد من لوحات PDF جوه مهمة الحصر (معايرة + بُعد تحقق)، وشاشة البداية الجديدة زي ما هي.",
+  "pub_date": "2026-12-02T12:53:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocERsWXNDaUZRdWs2K2dTTWdxSHExOU10ZzZTckZMSC9PY1NpRlFnNk9vSk1jUlVoZzRRWjltazJ0YzI3anE1Rmk1N3NWTWZuc2FQWjZSTFN1d091ZUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExODI2CWZpbGU6QVNBU18wLjMyLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMwpKTDh3QVBEUXphb0s1OE1ZTlZNV1JRNmlFa3Z6a2NuMWt5Q0ZINWVFcVQ4Vk0rb3ZMV2sybGNXUWtWZmxqU2krazQyMkxrdWh5QXpXU0VZWkFNYnpBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.3/ASAS_0.32.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEpacFRlcElRWmZCN0NmRndWYnRzdGU3Y3cxYkhFd21KdE9hd2VMaWRGS0RzRU9RenRUSTVJMVNoeXIxS01LV1RabHREeHd2dkNiaHVTcldRWkhrR3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1MzA3CWZpbGU6QVNBU18wLjMzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzMuMApUdlJibG0wWTFJMWlGUktBMm90aWYwR0VBVFQzbXhab0N1Q3c0WmdzVnN2UU05OTdHMlhBTjFIU09MUUcxbUZ2UmtwWGFpZ1M5akpUV1I5a0hHamhCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.33.0/ASAS_0.33.0_x64-setup.exe"
     }
   }
 }
