@@ -1,11 +1,11 @@
 {
-  "version": "0.32.2",
-  "notes": "أساس ويب v0.32.2: اسم «مشروعاتي» بدل «المشاريع الحالية»، و«امسح مشروع» بينقله للمحذوفات (يرجع تاني) بضغطتين تأكيد.",
-  "pub_date": "2026-12-02T10:24:43Z",
+  "version": "0.32.3",
+  "notes": "ASAS Desktop 0.32.3 — شاشة البداية بشكل الموقع: البلد واللغة، والخلفية حسب البلد، ومشروعاتي",
+  "pub_date": "2026-12-02T11:54:59Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocE1zcVlQN3lRS2xIYkNhNHdLRkI0VEZmWHo1eGdhNVNUbVhCdklhNVQ0VVhhSUt6MmVBblVBb1RMcmUyYmhEbHdNV0plYzlKNkNLVENIa1Q5UEVHdVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2NDIwCWZpbGU6QVNBU18wLjMyLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMgpYT0xteCtzN2IwSWtRWEI5aUFOWlBkYWVqWHc1dzBCRXZ1ZDV1SStId0VTWkJtbXkzaXNxRzM0dGlnWm5yRm1KenB0eG96aklMNUkwNUxmc1JidGFCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.2/ASAS_0.32.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocERsWXNDaUZRdWs2K2dTTWdxSHExOU10ZzZTckZMSC9PY1NpRlFnNk9vSk1jUlVoZzRRWjltazJ0YzI3anE1Rmk1N3NWTWZuc2FQWjZSTFN1d091ZUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExODI2CWZpbGU6QVNBU18wLjMyLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzIuMwpKTDh3QVBEUXphb0s1OE1ZTlZNV1JRNmlFa3Z6a2NuMWt5Q0ZINWVFcVQ4Vk0rb3ZMV2sybGNXUWtWZmxqU2krazQyMkxrdWh5QXpXU0VZWkFNYnpBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.32.3/ASAS_0.32.3_x64-setup.exe"
     }
   }
 }
