@@ -1,11 +1,11 @@
 {
-  "version": "0.33.0",
-  "notes": "أساس 0.33.0: قياس الأطوال والمساحات والأعداد من لوحات PDF جوه مهمة الحصر (معايرة + بُعد تحقق)، وشاشة البداية الجديدة زي ما هي.",
-  "pub_date": "2026-12-02T12:53:04Z",
+  "version": "0.34.0",
+  "notes": "0.34.0: الدخول بحساب أساس، وقت الاستخدام والمساحة للوحة المالك، و«(تجريبي)» جنب اللوجو",
+  "pub_date": "2026-12-03T17:33:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEpacFRlcElRWmZCN0NmRndWYnRzdGU3Y3cxYkhFd21KdE9hd2VMaWRGS0RzRU9RenRUSTVJMVNoeXIxS01LV1RabHREeHd2dkNiaHVTcldRWkhrR3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1MzA3CWZpbGU6QVNBU18wLjMzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzMuMApUdlJibG0wWTFJMWlGUktBMm90aWYwR0VBVFQzbXhab0N1Q3c0WmdzVnN2UU05OTdHMlhBTjFIU09MUUcxbUZ2UmtwWGFpZ1M5akpUV1I5a0hHamhCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.33.0/ASAS_0.33.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocElJQWh5VmV1dERONUxCL1dZbWFzdVlYZjYvUFpsNDM1T1A5dHc5djFWb2Q1aUlqMnJIdzNMTUs3RzZZTE90WDhLSVp2aFlzVUd1clNCWEF3ckJOZUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NTIxCWZpbGU6QVNBU18wLjM0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzQuMApnY1dqbGtvNEt5d3YySVZ6aDZ0U2Z3WHp5NFlCVjlnWGdpenN4TTU5Y0RzOHVBWFVta0ZIaENWb2JqSlVlS3RYbFd5VTFoRGVidk5pdjV4NEgxU1hDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.34.0/ASAS_0.34.0_x64-setup.exe"
     }
   }
 }
