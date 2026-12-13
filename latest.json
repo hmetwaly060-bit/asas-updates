@@ -1,11 +1,11 @@
 {
-  "version": "0.34.0",
-  "notes": "0.34.0: الدخول بحساب أساس، وقت الاستخدام والمساحة للوحة المالك، و«(تجريبي)» جنب اللوجو",
-  "pub_date": "2026-12-03T17:33:45Z",
+  "version": "0.70.0",
+  "notes": "ASAS 0.70.0 — المكتبة الموحدة (ويب v0.70.1): التسعير من سجلات المكتبة، تعديلات العميل مقترحات للمالك",
+  "pub_date": "2026-12-13T14:41:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocElJQWh5VmV1dERONUxCL1dZbWFzdVlYZjYvUFpsNDM1T1A5dHc5djFWb2Q1aUlqMnJIdzNMTUs3RzZZTE90WDhLSVp2aFlzVUd1clNCWEF3ckJOZUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NTIxCWZpbGU6QVNBU18wLjM0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMzQuMApnY1dqbGtvNEt5d3YySVZ6aDZ0U2Z3WHp5NFlCVjlnWGdpenN4TTU5Y0RzOHVBWFVta0ZIaENWb2JqSlVlS3RYbFd5VTFoRGVidk5pdjV4NEgxU1hDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.34.0/ASAS_0.34.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEJ4Ym5yYnlMSTArOUtBb25ZTXNRYUgrMFRVRUFwVTVhWlRiZ1I4ZWdGd1FGTWcxT1FUZUdXZ2EwT0FLSEViKzl3WmJHVjdoR3hnZ1Q3R0NmdzBtSkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcyMTM3CWZpbGU6QVNBU18wLjcwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzAuMApaSHlQVkd6czQ0bkhjZFk3MmpsTVMzaVRTR0dwa2RTTTJ2NGtHTmlpS3NDQjdXbXFoWDJmYkRSYlNXS3hZd2tKNTY3WXFXVW1DdzY3alF3RExWWFVDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.70.0/ASAS_0.70.0_x64-setup.exe"
     }
   }
 }
