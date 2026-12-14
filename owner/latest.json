@@ -1,0 +1,11 @@
+{
+  "version": "0.71.2",
+  "notes": "ASAS Desktop 0.71.2",
+  "pub_date": "2026-12-14T06:42:05Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEo5eGZEUnRXN0pBemdrZWRuVldWVWZONUpReThFVTdtZlpJWUh4NEVJeHlxUmRXV3Z6ZXNkT0NyUjFpK2VTM3JpUk9DVjl5UDJGdTc0TGVCSXZMVEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI5ODc2CWZpbGU6QVNBU18wLjcxLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzEuMgp5a0k1M1RJYXdYb3RGWmFGSnZNcHRxcHAvWjA1Q1R2VnNZcnduTUlBMzU1S1gvcW1pL21HU2ZYbEhZWjhhVWhweHZkVnFHQnNGdUE5M1haUitTcFhBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/owner/releases/0.71.2/ASAS_0.71.2_x64-owner-setup.exe"
+    }
+  }
+}

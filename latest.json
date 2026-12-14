@@ -1,11 +1,11 @@
 {
-  "version": "0.70.0",
-  "notes": "ASAS 0.70.0 — المكتبة الموحدة (ويب v0.70.1): التسعير من سجلات المكتبة، تعديلات العميل مقترحات للمالك",
-  "pub_date": "2026-12-13T14:41:01Z",
+  "version": "0.71.2",
+  "notes": "ASAS Desktop 0.71.2",
+  "pub_date": "2026-12-14T06:42:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEJ4Ym5yYnlMSTArOUtBb25ZTXNRYUgrMFRVRUFwVTVhWlRiZ1I4ZWdGd1FGTWcxT1FUZUdXZ2EwT0FLSEViKzl3WmJHVjdoR3hnZ1Q3R0NmdzBtSkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcyMTM3CWZpbGU6QVNBU18wLjcwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzAuMApaSHlQVkd6czQ0bkhjZFk3MmpsTVMzaVRTR0dwa2RTTTJ2NGtHTmlpS3NDQjdXbXFoWDJmYkRSYlNXS3hZd2tKNTY3WXFXVW1DdzY3alF3RExWWFVDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.70.0/ASAS_0.70.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzlETnZqcWdocEUwOVVKR0diYUZBdUcrU1dTcTczYXZyM3lUbnR0RENjUjFqKytWeUVaVmV0NFV3RHUzbm9YcGc5SFQ1S3RxSGRVOEVROW1IZ2dYNU8xSnQxblFUSXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI5ODIzCWZpbGU6QVNBU18wLjcxLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzEuMgpmS3pRMFk4SG5DeXZaeE5QRTBFZ2lEamtwRnRRb0lpUVF1ZU5ENmo4T29aVy9zb2F5ZGd2YzBZcmxBcHl2U0dTS3pRcmhhcU9PZ3JsWnRadkxGT0pEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/hmetwaly060-bit/asas-updates/main/releases/0.71.2/ASAS_0.71.2_x64-setup.exe"
     }
   }
 }
